@@ -1,4 +1,5 @@
 # 📱 Enterprise E-Commerce Revenue & Retention Analytics Engine
+Author: Md Ubed Ur Rahman
 
 ## 🏗️ 1. Database Architecture & Schema Design
 This project architectures a relational data platform for a multi-channel **Consumer Electronics & Gadgets** e-commerce ecosystem. The environment is optimized using a **Star Schema** variant deployed natively within **Microsoft SQL Server (T-SQL)** to maximize query performance and ensure seamless schema mapping into modern BI tools.
