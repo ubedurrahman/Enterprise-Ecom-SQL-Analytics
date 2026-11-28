@@ -40,3 +40,6 @@ This project architectures a relational data platform for a multi-channel **Cons
 *   **Engine & Interface:** Microsoft SQL Server Management Studio (SSMS)
 *   **SQL Dialect:** Transact-SQL (T-SQL Natively)
 *   **Competencies:** Table structures, relational key constraints, multi-stage nested CTE scripts, windowing partitions (`OVER`), time-series date parsing (`FORMAT / DATEDIFF`), logical conditional formatting (`CASE`), and data casting math (`CAST AS DECIMAL`).
+
+## 📜 License & Usage
+© 2026 **Md Ubed Ur Rahman**. All rights reserved. Shared for portfolio and recruiter evaluation purposes.
