@@ -13,16 +13,16 @@ This project architectures a relational data platform for a multi-channel **Cons
 
 ## 🧠 2. Core Business Problems Solved via T-SQL
 
-### 💰 Core Queries I: Financial Performance & Revenue (Day 4)
+### 💰 Core Queries I: Financial Performance & Revenue 
 *   **VIP Account Allocation:** Summarized individual order metrics to identify high-value consumer cohorts by total revenue contributions.
 *   **Time-Series Income Velocity:** Aggregated day-level orders into structured year-month (`yyyy-MM`) summaries to monitor corporate sales trends over time.
 *   **Average Order Value (AOV):** Uncovered the store's baseline basket sizes and item quantities per transaction to guide future cross-selling initiatives.
 
-### 📈 Core Queries II: Growth Momentum & Marketing ROI (Day 5)
+### 📈 Core Queries II: Growth Momentum & Marketing ROI 
 *   **Month-over-Month (MoM) Category Velocity:** Leveraged **Common Table Expressions (CTEs)** and advanced window operations (`LAG()`) to compute the net revenue growth rate of different product sectors (Audio, Displays, Peripherals) across sequential months.
 *   **Marketing Attribution Performance:** Managed multi-table `LEFT JOIN` logic arrays to measure the exact customer sign-up conversion rate percentage (`conversion_rate_pct`) against actual purchase value across digital ad platforms (Google, Meta, YouTube, Email, Organic).
 
-### 🔄 Core Queries III: Retention Matrix & Value Segmentation (Day 6)
+### 🔄 Core Queries III: Retention Matrix & Value Segmentation 
 *   **Repeat-Purchase Density:** Calculated the business retention index by filtering one-off test shoppers from highly loyal, repeat buyers.
 *   **Critical Churn Alert Logging:** Constructed precise date calculations (`DATEDIFF`) to flag stagnant consumer files that haven't registered an order within a 90-day trailing benchmark boundary.
 *   **Audience Portfolio Value Tiering:** Utilized conditional logic structures (`CASE WHEN`) to split the buyer network into actionable marketing management segments based on their absolute **Customer Lifetime Value (LTV)** boundaries.
