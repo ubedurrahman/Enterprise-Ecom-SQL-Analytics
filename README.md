@@ -37,10 +37,19 @@ This project architectures a relational data platform for a multi-channel **Cons
 
 ---
 
-## 🛠️ 4. Technical Environment & Skills Demonstrated
-*   **Engine & Interface:** Microsoft SQL Server Management Studio (SSMS)
-*   **SQL Dialect:** Transact-SQL (T-SQL Natively)
-*   **Competencies:** Table structures, relational key constraints, multi-stage nested CTE scripts, windowing partitions (`OVER`), time-series date parsing (`FORMAT / DATEDIFF`), logical conditional formatting (`CASE`), and data casting math (`CAST AS DECIMAL`).
+## ⚡ 4. Database Performance Tuning & Indexing (05_Performance_INDEXING.sql)
+
+To prevent full table scans and maintain sub-second query execution as transaction volume scales, targeted Non-Clustered and Filtered Indexes were implemented on the consumerelectronics Star Schema:
+• Date-Range & Incremental Refresh Index (IX_Orders_OrderDate): Covers orders(order_date) with INCLUDE (customer_id, product_id, quantity, total_amount) to accelerate monthly revenue aggregations and Power BI RangeStart/RangeEnd incremental partitioning.
+• Composite Customer Retention Index (IX_Orders_CustomerID_OrderDate): Optimizes VIP Customer Lifetime Value (LTV) and 90-day cohort churn window queries without expensive key lookups.
+• Filtered Settlement Index (IX_Transactions_SuccessOnly): Indexes transactions(order_id) strictly WHERE payment_status = 'Success', reducing index storage overhead and excluding 'Failed' and 'Refunded' records from net-revenue scans.
+
+---
+## 🛠️ 5. Technical Environment & Skills Demonstrated
+
+• Engine & Interface: Microsoft SQL Server Management Studio (SSMS)
+• SQL Dialect: Transact-SQL (T-SQL Natively)
+• Competencies: Star Schema modeling, relational constraints (PRIMARY KEY, FOREIGN KEY, CHECK, UNIQUE), query optimization (NONCLUSTERED & FILTERED indexes), multi-stage nested CTEs, window partitions (OVER, LAG), time-series date parsing (FORMAT / DATEDIFF), conditional segmentation (CASE), and precision casting (CAST AS DECIMAL).
 
 ## 📜 License & Usage
 © 2026 **Md Ubed Ur Rahman**. All rights reserved. Shared for portfolio and recruiter evaluation purposes.
